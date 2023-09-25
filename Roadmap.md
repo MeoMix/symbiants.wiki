@@ -12,7 +12,12 @@ One major advantage of implementing this first is the ability to easily, and con
 
 Story Mode is a game mode which always runs in "real-time" and is not able to be sped up by the user. Story Mode does not run for an indefinite period of time - instead a story is a 3d/7d/30d commitment to maintaining a colony from inception.
 
+Story Mode involves a basic "character creation" screen for the Queen. This allows the user to set Queen's name and color. The story begins with Queen falling from space, through the sky, and landing on the ground. She lands in an egg shell which cracks upon landing and she emerges unscathed, but hungry and cold. The world is covered in fog of war. The player is able to ping locations close to Queen, Queen senses the ping and wanders in that direction. With a little effort, Queen is able to be led to food, eats, and is then led to a crystal-adjacent location to begin digging a nest.
+
 * Breathwork Exercise
+
+Breathwork Exercise is a cutscene which turns the entire screen pitch black. The user is then prompted through a breathing exercise - inhale, hold, exhale, hold. This continues for a while. Calm music slowly fades in over the course of the exercise and the UI slowly shifts from pitch black to Satellite View. The UI transition effect for this is a first-person perspective of someone opening their eyes as if they were waking up from a deep sleep.
+
 * Basic Satellite View
 * Sandbox Mode - Above Ground
 * Story Mode - Above Ground
