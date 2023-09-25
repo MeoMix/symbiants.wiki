@@ -19,6 +19,9 @@ Story Mode involves a basic "character creation" screen for the Queen. This allo
 Breathwork Exercise is a cutscene which turns the entire screen pitch black. The user is then prompted through a breathing exercise - inhale, hold, exhale, hold. This continues for a while. Calm music slowly fades in over the course of the exercise and the UI slowly shifts from pitch black to Satellite View. The UI transition effect for this is a first-person perspective of someone opening their eyes as if they were waking up from a deep sleep.
 
 * Basic Satellite View
+
+Basic Satellite View is a first-person POV showing the inside of a cluttered, technophilic satellite. It's not a simulation and is a point-and-click experience. One monitor, prominently displayed, clearly shows the ant colony simulation. If the user interacts with this monitor then they are returned to the ant simulation and are unable to return to Satellite until next day. There are other monitors, but most are disabled for Basic Satellite View. One enabled monitor allows the user to see stats on the progress of their colony. For example, growth rate over time, food storage, deaths, births, etc.  Another allows the user to see their own progress. For example, how many days in a row have they engaged with the Breathwork Exercise and how much time have they spent in meditation.
+
 * Sandbox Mode - Above Ground
 * Story Mode - Above Ground
 * Enhanced Satellite View
