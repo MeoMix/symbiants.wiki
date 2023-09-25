@@ -32,5 +32,14 @@ Player is able to create and destroy pheromone trails, place food, spawn ants, p
 
 Story Mode - Above Ground introduces the concept of day/night cycles and fog. When night approaches, the fog rolls in. The fog forces ants back to Underground View and destroys pheromone trails. When dawn approaches, the fog recedes. Some aspects of the environment shift during the night, but primary food sources remain in fixed locations. Ants begin each day searching for food again and it takes them some time to find food and more time to establish optimal pathways.
 
-* Enhanced Satellite View
-* Journal Exercise
+* Enhanced Satellite View (Stretch Goal)
+
+Enhanced Satellite View brings more of the monitors online. One of the monitors allows for scanning the planet to detect weather events and adjacent, unlockable areas for ants to expand into. Another monitor allows the user to record notes about the progress of the colony as well as themselves. The user is able to take screenshots of the colony and make a digital scrapbook documenting their journey. Another monitor provides the ability to converse with an AI embedded into the satellite. The AI acts as a comedic therapist.
+
+* Journal Exercise (Stretch Goal)
+
+The Journal Exercise is exposed through the Scrapbook monitor in Enhanced Satellite View. The journaling exercise is expected to be completed in a few minutes. It's an opportunity to record positive affirmations, acknowledge successes, and record important events - for both what's occurred on planet as well as in the players real life.
+
+* Comedic AI Therapist (Stretch Goal)
+
+Comedic AI Therapist is an implementation of ChatGPT which is fed journal entries and game state and engages the player based on these states. It's not intended to be anything near a replacement for real therapy. It's more trying to be a means to increasing engagement, providing emergent textual behavior, and to make the feeling of being trapped in space feel less lonely.
